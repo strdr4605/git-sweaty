@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-25T23:24:38.235607+00:00",
+  "generated_at": "2026-11-28T21:56:38.311139+00:00",
   "years": {
     "2024": {
       "Badminton": {
@@ -14510,6 +14510,16 @@
           "distance": 2553.0,
           "elevation_gain": 21.0,
           "moving_time": 1971.2169799804688
+        },
+        "2026-11-27": {
+          "activity_ids": [
+            "25217298182",
+            "25218713861"
+          ],
+          "count": 2,
+          "distance": 2556.5399169921875,
+          "elevation_gain": 41.0,
+          "moving_time": 1547.0
         }
       },
       "WeightTraining": {
@@ -17437,6 +17447,33 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 303.8810119628906
+        },
+        "2026-11-26": {
+          "activity_ids": [
+            "25210088783"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 247.8090057373047
+        },
+        "2026-11-27": {
+          "activity_ids": [
+            "25219098636"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 163.16900634765625
+        },
+        "2026-11-28": {
+          "activity_ids": [
+            "25228809774"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 168.79200744628906
         }
       },
       "Workout": {
