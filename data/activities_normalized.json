@@ -28845,5 +28845,70 @@
     "start_date_local": "2026-12-07T18:23:20",
     "type": "Yoga",
     "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25332918739",
+    "moving_time": 284.40301513671875,
+    "name": "For\u0163\u0103",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-08T17:41:44",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25343943753",
+    "moving_time": 366.7760009765625,
+    "name": "For\u0163\u0103",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-09T18:08:10",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25344441613",
+    "moving_time": 2407.931884765625,
+    "name": "Yoga",
+    "raw_activity_type": "yoga",
+    "raw_type": "yoga",
+    "start_date_local": "2026-12-09T18:44:08",
+    "type": "Yoga",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 1625.6700439453125,
+    "elevation_gain": 36.0,
+    "id": "25345517399",
+    "moving_time": 1070.0,
+    "name": "Chisinau Walking",
+    "raw_activity_type": "walking",
+    "raw_type": "walking",
+    "start_date_local": "2026-12-09T20:35:29",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25354943057",
+    "moving_time": 315.9020080566406,
+    "name": "For\u0163\u0103",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-10T19:27:36",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
