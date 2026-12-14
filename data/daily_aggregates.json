@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:22:26.249706+00:00",
+  "generated_at": "2026-12-14T05:21:55.647389+00:00",
   "years": {
     "2024": {
       "Badminton": {
@@ -13029,6 +13029,15 @@
           "distance": 27.8700008392334,
           "elevation_gain": 0.0,
           "moving_time": 17.0
+        },
+        "2026-12-13": {
+          "activity_ids": [
+            "25382796061"
+          ],
+          "count": 1,
+          "distance": 79.16999816894531,
+          "elevation_gain": 0.0,
+          "moving_time": 77.0
         }
       },
       "Walk": {
@@ -14592,6 +14601,24 @@
           "distance": 1625.6700439453125,
           "elevation_gain": 36.0,
           "moving_time": 1070.0
+        },
+        "2026-12-12": {
+          "activity_ids": [
+            "25379669932"
+          ],
+          "count": 1,
+          "distance": 1929.280029296875,
+          "elevation_gain": 28.0,
+          "moving_time": 1478.0
+        },
+        "2026-12-13": {
+          "activity_ids": [
+            "25383840791"
+          ],
+          "count": 1,
+          "distance": 4195.169921875,
+          "elevation_gain": 17.0,
+          "moving_time": 3895.9349975585938
         }
       },
       "WeightTraining": {
@@ -17654,6 +17681,33 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 315.9020080566406
+        },
+        "2026-12-11": {
+          "activity_ids": [
+            "25365288326"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 386.6650085449219
+        },
+        "2026-12-12": {
+          "activity_ids": [
+            "25373587558"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 297.656005859375
+        },
+        "2026-12-13": {
+          "activity_ids": [
+            "25384416077"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 292.5220031738281
         }
       },
       "Workout": {
@@ -18275,6 +18329,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2407.931884765625
+        },
+        "2026-12-12": {
+          "activity_ids": [
+            "25373995890"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1919.2459716796875
         }
       },
       "breathwork": {
