@@ -16582,6 +16582,34 @@
       "subtype": "strength_training",
       "type": "WeightTraining",
       "year": 2026
+    },
+    {
+      "date": "2026-12-14",
+      "hour": 17,
+      "subtype": "strength_training",
+      "type": "WeightTraining",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-14",
+      "hour": 18,
+      "subtype": "yoga",
+      "type": "Yoga",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-15",
+      "hour": 20,
+      "subtype": "strength_training",
+      "type": "WeightTraining",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-16",
+      "hour": 8,
+      "subtype": "strength_training",
+      "type": "WeightTraining",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -34292,6 +34320,33 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 292.5220031738281
+        },
+        "2026-12-14": {
+          "activity_ids": [
+            "25393819407"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 219.177001953125
+        },
+        "2026-12-15": {
+          "activity_ids": [
+            "25406535894"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 385.20098876953125
+        },
+        "2026-12-16": {
+          "activity_ids": [
+            "25410798714"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 312.0570068359375
         }
       },
       "Workout": {
@@ -34922,6 +34977,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1919.2459716796875
+        },
+        "2026-12-14": {
+          "activity_ids": [
+            "25394465814"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3603.593017578125
         }
       },
       "breathwork": {
@@ -34978,7 +35042,7 @@
     }
   },
   "garmin_profile_url": "https://connect.garmin.com/modern/profile/b8379fe7-f4a0-4e07-a963-378980c2d531",
-  "generated_at": "2026-12-14T05:21:55.665503+00:00",
+  "generated_at": "2026-12-16T22:26:14.322149+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://connect.garmin.com/modern/profile/b8379fe7-f4a0-4e07-a963-378980c2d531",
   "repo": "strdr4605/git-sweaty",
