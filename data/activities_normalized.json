@@ -29053,5 +29053,57 @@
     "start_date_local": "2026-12-16T08:39:58",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-17",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25426025359",
+    "moving_time": 323.9519958496094,
+    "name": "For\u0163\u0103",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-17T18:16:25",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-18",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25436527701",
+    "moving_time": 175.8249969482422,
+    "name": "For\u0163\u0103",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-18T20:16:51",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-18",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25436962194",
+    "moving_time": 3301.06005859375,
+    "name": "Yoga",
+    "raw_activity_type": "yoga",
+    "raw_type": "yoga",
+    "start_date_local": "2026-12-18T20:31:17",
+    "type": "Yoga",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25440537383",
+    "moving_time": 260.4960021972656,
+    "name": "For\u0163\u0103",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-19T10:07:42",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]

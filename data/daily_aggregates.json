@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:26:14.299247+00:00",
+  "generated_at": "2026-12-19T18:57:49.746459+00:00",
   "years": {
     "2024": {
       "Badminton": {
@@ -17735,6 +17735,33 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 312.0570068359375
+        },
+        "2026-12-17": {
+          "activity_ids": [
+            "25426025359"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 323.9519958496094
+        },
+        "2026-12-18": {
+          "activity_ids": [
+            "25436527701"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 175.8249969482422
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "25440537383"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 260.4960021972656
         }
       },
       "Workout": {
@@ -18374,6 +18401,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 3603.593017578125
+        },
+        "2026-12-18": {
+          "activity_ids": [
+            "25436962194"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3301.06005859375
         }
       },
       "breathwork": {
