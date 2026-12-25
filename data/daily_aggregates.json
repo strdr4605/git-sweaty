@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:37:30.756093+00:00",
+  "generated_at": "2026-12-25T20:19:00.724509+00:00",
   "years": {
     "2024": {
       "Badminton": {
@@ -14628,6 +14628,15 @@
           "distance": 3050.340087890625,
           "elevation_gain": 47.0,
           "moving_time": 2081.0
+        },
+        "2026-12-25": {
+          "activity_ids": [
+            "25502237006"
+          ],
+          "count": 1,
+          "distance": 1213.6700439453125,
+          "elevation_gain": 13.0,
+          "moving_time": 708.0
         }
       },
       "WeightTraining": {
@@ -17789,6 +17798,42 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 307.6759948730469
+        },
+        "2026-12-22": {
+          "activity_ids": [
+            "25477685156"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 161.54600524902344
+        },
+        "2026-12-23": {
+          "activity_ids": [
+            "25483518090"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 122.6520004272461
+        },
+        "2026-12-24": {
+          "activity_ids": [
+            "25493438031"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 275.6919860839844
+        },
+        "2026-12-25": {
+          "activity_ids": [
+            "25501238698"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 342.4259948730469
         }
       },
       "Workout": {
@@ -18437,6 +18482,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 3301.06005859375
+        },
+        "2026-12-25": {
+          "activity_ids": [
+            "25501544449"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1767.406005859375
         }
       },
       "breathwork": {

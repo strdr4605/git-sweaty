@@ -29144,5 +29144,83 @@
     "start_date_local": "2026-12-21T20:47:36",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-22",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25477685156",
+    "moving_time": 161.54600524902344,
+    "name": "For\u0163\u0103",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-22T23:19:02",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25483518090",
+    "moving_time": 122.6520004272461,
+    "name": "For\u0163\u0103",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-23T15:03:40",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25493438031",
+    "moving_time": 275.6919860839844,
+    "name": "For\u0163\u0103",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-24T14:26:40",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25501238698",
+    "moving_time": 342.4259948730469,
+    "name": "For\u0163\u0103",
+    "raw_activity_type": "strength_training",
+    "raw_type": "strength_training",
+    "start_date_local": "2026-12-25T13:33:59",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "25501544449",
+    "moving_time": 1767.406005859375,
+    "name": "Yoga",
+    "raw_activity_type": "yoga",
+    "raw_type": "yoga",
+    "start_date_local": "2026-12-25T14:18:18",
+    "type": "Yoga",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 1213.6700439453125,
+    "elevation_gain": 13.0,
+    "id": "25502237006",
+    "moving_time": 708.0,
+    "name": "Chisinau Walking",
+    "raw_activity_type": "walking",
+    "raw_type": "walking",
+    "start_date_local": "2026-12-25T15:11:33",
+    "type": "Walk",
+    "year": 2026
   }
 ]
